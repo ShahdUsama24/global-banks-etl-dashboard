@@ -1,0 +1,185 @@
+2026-04-24 23:25:33,868 [INFO] ETL pipeline started at 2026-04-24T23:25:33.868095
+2026-04-24 23:25:33,876 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:25:44,143 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:27:28,773 [INFO] ETL pipeline started at 2026-04-24T23:27:28.773954
+2026-04-24 23:27:28,773 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:29:11,618 [INFO] ETL pipeline started at 2026-04-24T23:29:11.618067
+2026-04-24 23:29:11,621 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:29:18,486 [INFO] Extracted 10 rows.
+2026-04-24 23:29:18,487 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:29:18,501 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:29:18,542 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:29:18,590 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:29:18,634 [INFO] 
+--- All banks ---
+ Rank                               Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1                          JPMorgan Chase          432.92          342.01          402.62        35910.71
+    2                         Bank of America          231.52          182.90          215.31        19204.58
+    3 Industrial and Commercial Bank of China          194.56          153.70          180.94        16138.75
+    4              Agricultural Bank of China          160.68          126.94          149.43        13328.41
+    5                               HDFC Bank          157.91          124.75          146.86        13098.63
+    6                             Wells Fargo          155.87          123.14          144.96        12929.42
+    7                       HSBC Holdings PLC          148.90          117.63          138.48        12351.26
+    8                          Morgan Stanley          140.83          111.26          130.97        11681.85
+    9                 China Construction Bank          139.82          110.46          130.03        11598.07
+   10                           Bank of China          136.81          108.08          127.23        11348.39
+2026-04-24 23:29:18,640 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+  150.09
+2026-04-24 23:29:18,645 [INFO] 
+--- Top 5 banks by USD cap ---
+                              Bank name  MC_USD_Billion
+                         JPMorgan Chase          432.92
+                        Bank of America          231.52
+Industrial and Commercial Bank of China          194.56
+             Agricultural Bank of China          160.68
+                              HDFC Bank          157.91
+2026-04-24 23:29:18,645 [INFO] ETL pipeline finished at 2026-04-24T23:29:18.645747
+2026-04-24 23:30:42,261 [INFO] ETL pipeline started at 2026-04-24T23:30:42.261649
+2026-04-24 23:30:42,262 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:30:47,154 [INFO] Extracted 1 rows.
+2026-04-24 23:30:47,154 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:30:47,163 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:30:47,169 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:30:47,214 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:30:47,227 [INFO] 
+--- All banks ---
+ Rank Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1      2023          2024.0         1598.96         1882.32        167890.8
+2026-04-24 23:30:47,231 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+ 1598.96
+2026-04-24 23:30:47,237 [INFO] 
+--- Top 5 banks by USD cap ---
+Bank name  MC_USD_Billion
+     2023          2024.0
+2026-04-24 23:30:47,237 [INFO] ETL pipeline finished at 2026-04-24T23:30:47.237506
+2026-04-24 23:31:23,957 [INFO] ETL pipeline started at 2026-04-24T23:31:23.957023
+2026-04-24 23:31:23,957 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:31:27,739 [INFO] Extracted 1 rows.
+2026-04-24 23:31:27,740 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:31:27,748 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:31:27,753 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:31:27,790 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:31:27,805 [INFO] 
+--- All banks ---
+ Rank Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1      2023          2024.0         1598.96         1882.32        167890.8
+2026-04-24 23:31:27,811 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+ 1598.96
+2026-04-24 23:31:27,817 [INFO] 
+--- Top 5 banks by USD cap ---
+Bank name  MC_USD_Billion
+     2023          2024.0
+2026-04-24 23:31:27,818 [INFO] ETL pipeline finished at 2026-04-24T23:31:27.817565
+2026-04-24 23:32:30,755 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:32:36,562 [INFO] Extracted 1 rows.
+2026-04-24 23:34:34,477 [INFO] ETL pipeline started at 2026-04-24T23:34:34.477334
+2026-04-24 23:34:34,479 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:34:37,430 [INFO] Extracted 10 rows.
+2026-04-24 23:34:37,431 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:34:37,444 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:34:37,450 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:34:37,552 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:34:37,591 [INFO] 
+--- All banks ---
+ Rank                               Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1                          JPMorgan Chase          432.92          342.01          402.62        35910.71
+    2                         Bank of America          231.52          182.90          215.31        19204.58
+    3 Industrial and Commercial Bank of China          194.56          153.70          180.94        16138.75
+    4              Agricultural Bank of China          160.68          126.94          149.43        13328.41
+    5                               HDFC Bank          157.91          124.75          146.86        13098.63
+    6                             Wells Fargo          155.87          123.14          144.96        12929.42
+    7                       HSBC Holdings PLC          148.90          117.63          138.48        12351.26
+    8                          Morgan Stanley          140.83          111.26          130.97        11681.85
+    9                 China Construction Bank          139.82          110.46          130.03        11598.07
+   10                           Bank of China          136.81          108.08          127.23        11348.39
+2026-04-24 23:34:37,599 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+  150.09
+2026-04-24 23:34:37,605 [INFO] 
+--- Top 5 banks by USD cap ---
+                              Bank name  MC_USD_Billion
+                         JPMorgan Chase          432.92
+                        Bank of America          231.52
+Industrial and Commercial Bank of China          194.56
+             Agricultural Bank of China          160.68
+                              HDFC Bank          157.91
+2026-04-24 23:34:37,607 [INFO] ETL pipeline finished at 2026-04-24T23:34:37.607805
+2026-04-24 23:37:14,470 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:37:19,402 [INFO] Extracted 10 rows.
+2026-04-24 23:37:23,955 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:37:23,966 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:37:28,189 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:37:28,247 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:39:13,508 [INFO] ETL pipeline started at 2026-04-24T23:39:13.508840
+2026-04-24 23:39:13,509 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:39:18,039 [INFO] Extracted 10 rows.
+2026-04-24 23:39:18,039 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:39:18,039 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:39:18,053 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:39:18,093 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:39:18,112 [INFO] 
+--- All banks ---
+ Rank                               Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1                          JPMorgan Chase          432.92          342.01          402.62        35910.71
+    2                         Bank of America          231.52          182.90          215.31        19204.58
+    3 Industrial and Commercial Bank of China          194.56          153.70          180.94        16138.75
+    4              Agricultural Bank of China          160.68          126.94          149.43        13328.41
+    5                               HDFC Bank          157.91          124.75          146.86        13098.63
+    6                             Wells Fargo          155.87          123.14          144.96        12929.42
+    7                       HSBC Holdings PLC          148.90          117.63          138.48        12351.26
+    8                          Morgan Stanley          140.83          111.26          130.97        11681.85
+    9                 China Construction Bank          139.82          110.46          130.03        11598.07
+   10                           Bank of China          136.81          108.08          127.23        11348.39
+2026-04-24 23:39:18,119 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+  150.09
+2026-04-24 23:39:18,133 [INFO] 
+--- Top 5 banks by USD cap ---
+                              Bank name  MC_USD_Billion
+                         JPMorgan Chase          432.92
+                        Bank of America          231.52
+Industrial and Commercial Bank of China          194.56
+             Agricultural Bank of China          160.68
+                              HDFC Bank          157.91
+2026-04-24 23:39:18,133 [INFO] ETL pipeline finished at 2026-04-24T23:39:18.133504
+2026-04-24 23:43:59,976 [INFO] ETL pipeline started at 2026-04-24T23:43:59.976023
+2026-04-24 23:43:59,982 [INFO] Extracting data from: https://web.archive.org/web/20230908091635/https://en.wikipedia.org/wiki/List_of_largest_banks
+2026-04-24 23:44:05,123 [INFO] Extracted 10 rows.
+2026-04-24 23:44:05,124 [INFO] Loading exchange rates from: exchange_rate.csv
+2026-04-24 23:44:05,152 [INFO] Transformation complete. Columns: ['Rank', 'Bank name', 'MC_USD_Billion', 'MC_GBP_Billion', 'MC_EUR_Billion', 'MC_INR_Billion']
+2026-04-24 23:44:05,183 [INFO] Data saved to CSV: Largest_banks_data.csv
+2026-04-24 23:44:05,269 [INFO] Data loaded to DB 'Banks.db', table 'Largest_banks'.
+2026-04-24 23:44:05,289 [INFO] 
+--- All banks ---
+ Rank                               Bank name  MC_USD_Billion  MC_GBP_Billion  MC_EUR_Billion  MC_INR_Billion
+    1                          JPMorgan Chase          432.92          342.01          402.62        35910.71
+    2                         Bank of America          231.52          182.90          215.31        19204.58
+    3 Industrial and Commercial Bank of China          194.56          153.70          180.94        16138.75
+    4              Agricultural Bank of China          160.68          126.94          149.43        13328.41
+    5                               HDFC Bank          157.91          124.75          146.86        13098.63
+    6                             Wells Fargo          155.87          123.14          144.96        12929.42
+    7                       HSBC Holdings PLC          148.90          117.63          138.48        12351.26
+    8                          Morgan Stanley          140.83          111.26          130.97        11681.85
+    9                 China Construction Bank          139.82          110.46          130.03        11598.07
+   10                           Bank of China          136.81          108.08          127.23        11348.39
+2026-04-24 23:44:05,297 [INFO] 
+--- Average GBP market cap ---
+ avg_gbp
+  150.09
+2026-04-24 23:44:05,306 [INFO] 
+--- Top 5 banks by USD cap ---
+                              Bank name  MC_USD_Billion
+                         JPMorgan Chase          432.92
+                        Bank of America          231.52
+Industrial and Commercial Bank of China          194.56
+             Agricultural Bank of China          160.68
+                              HDFC Bank          157.91
+2026-04-24 23:44:05,306 [INFO] ETL pipeline finished at 2026-04-24T23:44:05.306143
